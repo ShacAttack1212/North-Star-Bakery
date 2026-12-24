@@ -1,0 +1,201 @@
+
+/* North Star Bakery - Touchstone 3 Stylesheet */
+
+/* 1. Color palette */
+:root {
+    --cream: #fff8ed;
+    --brown: #563b2e;
+    --sage: #87977a;
+    --gold: #d5a64a;
+}
+
+/* 2. Basic page styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--cream);
+    color: var(--brown);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+img, video {
+    max-width: 100%;
+    height: auto;
+}
+
+/* 3. Header */
+header {
+    background-color: var(--brown);
+    color: var(--cream);
+    padding: 25px 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+/* 4. Navigation */
+nav {
+    background-color: var(--sage);
+    padding: 12px 16px;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 8px 12px;
+    display: inline-block;
+}
+
+nav a:hover,
+nav a:focus {
+    background-color: var(--brown);
+    border-radius: 5px;
+    text-decoration: underline;
+}
+
+/* 5. Main content */
+main {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 24px 18px;
+}
+
+section {
+    margin-bottom: 28px;
+}
+
+h1, h2, h3 {
+    color: var(--brown);
+    line-height: 1.25;
+}
+
+h2 {
+    border-bottom: 2px solid var(--gold);
+    padding-bottom: 8px;
+}
+
+p {
+    margin-bottom: 16px;
+}
+
+/* 6. Images and media */
+img {
+    display: block;
+    border-radius: 8px;
+    margin: 16px auto;
+}
+
+video {
+    display: block;
+    width: 100%;
+    margin: 20px auto;
+    border-radius: 8px;
+}
+
+/* 7. Forms */
+form {
+    max-width: 650px;
+    margin: 20px auto;
+}
+
+fieldset {
+    border: 2px solid var(--sage);
+    border-radius: 8px;
+    padding: 18px;
+    margin-bottom: 20px;
+}
+
+legend {
+    color: var(--brown);
+    font-weight: bold;
+    padding: 0 8px;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid var(--brown);
+    border-radius: 5px;
+    font: inherit;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+    width: auto;
+    margin-right: 8px;
+}
+
+button,
+input[type="submit"] {
+    background-color: var(--brown);
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    padding: 12px 20px;
+    margin-top: 15px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover,
+input[type="submit"]:hover {
+    background-color: var(--sage);
+}
+
+/* 8. Footer */
+footer {
+    background-color: var(--brown);
+    color: var(--cream);
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* 9. Larger screens - responsive layout */
+@media (min-width: 700px) {
+    nav ul {
+        flex-direction: row;
+        justify-content: center;
+        gap: 25px;
+    }
+
+    main {
+        padding: 40px 30px;
+    }
+
+    header h1 {
+        font-size: 2.5rem;
+    }
+}
