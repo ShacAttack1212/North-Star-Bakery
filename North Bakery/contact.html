@@ -8,7 +8,7 @@
 <body>
 
     <header>
-        <img src="media/bakery-logo.png"
+        <img src="bakery-logo_c.png"
              alt="North Star Bakery logo">
         <h1>Contact North Star Bakery</h1>
         <p>We would love to hear from you!</p>
@@ -37,67 +37,75 @@
         <section>
             <h2>Preorder and Inquiry Form</h2>
 
-            <form action="#" method="post">
+            
+<form action="#" method="post" id="contact-form" novalidate>
 
-                <fieldset>
-                    <legend>Customer Information</legend>
+    <fieldset>
+        <legend>Customer Information</legend>
 
-                    <p>
-                        <label for="customer-name">Full Name:</label>
-                        <input type="text" id="customer-name"
-                               name="customer-name"
-                               required minlength="2">
-                    </p>
+        <p>
+            <label for="customer-name">Full Name:</label>
+            <input type="text" id="customer-name"
+                   name="customer-name"
+                   required minlength="2">
+            <small class="error-message" id="name-error"></small>
+        </p>
 
-                    <p>
-                        <label for="email">Email Address:</label>
-                        <input type="email" id="email"
-                               name="email" required>
-                    </p>
+        <p>
+            <label for="email">Email Address:</label>
+            <input type="email" id="email"
+                   name="email" required>
+            <small class="error-message" id="email-error"></small>
+        </p>
 
-                    <p>
-                        <label for="pickup-date">Preferred Pickup Date:</label>
-                        <input type="date" id="pickup-date"
-                               name="pickup-date" required>
-                    </p>
-                </fieldset>
+        <p>
+            <label for="pickup-date">Preferred Pickup Date:</label>
+            <input type="date" id="pickup-date"
+                   name="pickup-date" required>
+            <small class="error-message" id="date-error"></small>
+        </p>
+    </fieldset>
 
-                <fieldset>
-                    <legend>Request Details</legend>
+    <fieldset>
+        <legend>Request Details</legend>
 
-                    <p>
-                        <label for="request-type">Request Type:</label>
-                        <select id="request-type"
-                                name="request-type" required>
-                            <option value="">Select an option</option>
-                            <option value="preorder">Preorder</option>
-                            <option value="question">General Question</option>
-                            <option value="custom-cake">Custom Cake Request</option>
-                        </select>
-                    </p>
+        <p>
+            <label for="request-type">Request Type:</label>
+            <select id="request-type"
+                    name="request-type" required>
+                <option value="">Select an option</option>
+                <option value="preorder">Preorder</option>
+                <option value="question">General Question</option>
+                <option value="custom-cake">Custom Cake Request</option>
+            </select>
+            <small class="error-message" id="type-error"></small>
+        </p>
 
-                    <p>
-                        <label for="item-details">What would you like to order or ask about?</label>
-                        <textarea id="item-details"
-                                  name="item-details"
-                                  rows="5" required
-                                  minlength="5"></textarea>
-                    </p>
+        <p>
+            <label for="item-details">What would you like to order or ask about?</label>
+            <textarea id="item-details"
+                      name="item-details"
+                      rows="5" required minlength="5"></textarea>
+            <small class="error-message" id="details-error"></small>
+        </p>
 
-                    <p>
-                        <label for="allergy-notes">Allergy Notes (if applicable):</label>
-                        <textarea id="allergy-notes"
-                                  name="allergy-notes"
-                                  rows="3"></textarea>
-                    </p>
-                </fieldset>
+        <p>
+            <label for="allergy-notes">Allergy Notes (if applicable):</label>
+            <textarea id="allergy-notes"
+                      name="allergy-notes"
+                      rows="3"></textarea>
+        </p>
+    </fieldset>
 
-                <p>
-                    <button type="submit">Submit Request</button>
-                    <button type="reset">Clear Form</button>
-                </p>
+    <p>
+        <button type="submit">Submit Request</button>
+        <button type="reset">Clear Form</button>
+    </p>
 
-            </form>
+    <p id="form-message" aria-live="polite"></p>
+
+</form>
+
         </section>
 
         <section>
@@ -124,6 +132,6 @@
             </ul>
         </nav>
     </footer>
-
+<script src="script.js"></script>
 </body>
 </html>
